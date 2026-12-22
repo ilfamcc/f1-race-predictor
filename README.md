@@ -2,6 +2,8 @@
 
 A machine-learning model that predicts the finishing order of a Formula 1 race from qualifying plus each driver's and team's recent form.
 
+Try the dashboard online: [f1-race-predictor on Streamlit](https://f1-race-predictor-jgnbzu8wbzb62zr88jqkwr.streamlit.app)
+
 Data: every race from 2014 to 2026 (275 races, ~5,600 driver results), from the free [Jolpica F1 API](https://github.com/jolpica/jolpica-f1) (the successor to Ergast).
 
 ## Results
