@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# API download cache (rebuilt automatically by fetch_data.py / fetch_practice.py)
+data/raw/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
